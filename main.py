@@ -8,8 +8,8 @@ from fastapi import FastAPI, Header, HTTPException
 from pydantic import BaseModel, Field
 
 app = FastAPI(
-    title="1X EXPERT AI API",
-    description="Modular Forex, Crypto and Quotex Signal Analysis API",
+    title="REAL TRADING SIGNAL BOT API",
+    description="Forex, Crypto and Quotex Signal Analysis API",
     version="1.1.0"
 )
 
